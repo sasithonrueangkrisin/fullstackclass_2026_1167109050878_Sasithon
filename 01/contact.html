@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | ศษิธร เรืองไกรศิลป์</title>
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
+</head>
+<body>
+<nav class="toolbar" aria-label="เมนูหลัก">
+  <a href="Resume.html">← กลับหน้าประวัติส่วนตัว</a>
+</nav>
+<main>
+  <h1>ติดต่อฉัน</h1>
+  <p class="intro">กรอกข้อมูลด้านล่างเพื่อส่งข้อความ</p>
+  <form id="contactForm" novalidate>
+    <label for="name">ชื่อ-นามสกุล
+      <input id="name" name="name" type="text" autocomplete="name" required>
+    </label>
+    <label for="email">อีเมล
+      <input id="email" name="email" type="email" autocomplete="email" required>
+    </label>
+    <label for="subject">หัวข้อ
+      <input id="subject" name="subject" type="text" required>
+    </label>
+    <label for="message">ข้อความ
+      <textarea id="message" name="message" required></textarea>
+    </label>
+    <button type="submit">ส่งข้อความ</button>
+    
+  </form>
+</main>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My CV</title>
+<link rel="stylesheet" href="Resume.css">
+<script src="Resume.js" defer></script>
+</head>
+<body>
+<nav class="toolbar" aria-label="เมนูหลัก">
+  <a href="contact.html">ติดต่อ</a>
+  <button class="ghost" id="themeBtn">🌙 โหมดมืด</button>
+  <button id="printBtn">Print / PDF</button>
+</nav>
+
+<div class="cv">
+  <aside>
+    <div class="photo" id="photo" title="คลิกเพื่อเปลี่ยนรูป"></div>
+    <div class="hint">คลิกวงกลมเพื่อใส่รูปของคุณ </div>
+    <input type="file" id="file" accept="image/*" hidden>
+    <h1>ศษิธร เรืองไกรศิลป์</h1>
+    <p class="role">Student</p>
+    <ul class="links">
+      <li><a href="sasithonrueangkrisin@gmail.com"><span class="dot email-dot"></span>sasithonrueangkrisin@gmail.com</a></li>
+      <li><a href="https://github.com/sasithonrueangkrisin"><span class="dot github-dot"></span>github.com/sasithonrueangkrisin</a></li>
+      <li><a href="https://linkedin.com/in/sasithonrueangkrisin"><span class="dot linkedin-dot"></span>linkedin.com/in/sasithonrueangkrisin</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section>
+      <h2>Education</h2>
+      <div class="item"><b>มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</b><span>สาขาวิชาวิทยาการคอมพิวเตอร์ · 2024 – ปัจจุบัน</span></div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill"><div class="skill-top"><span>Python</span><span>80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>Design</span><span>65%</span></div><div class="track"><div class="fill" data-w="65"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>AI</span><span>70%</span></div><div class="track"><div class="fill" data-w="70"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>VS Code</span><span>85%</span></div><div class="track"><div class="fill" data-w="85"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>Google Colab</span><span>80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>XAMPP</span><span>70%</span></div><div class="track"><div class="fill" data-w="70"></div></div></div>
+        <div class="skill"><div class="skill-top"><span>pgAdmin</span><span>65%</span></div><div class="track"><div class="fill" data-w="65"></div></div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="proj"><h3>Plant Doctor AI</h3><p>โปรเจกต์ Machine Learning สำหรับช่วยวินิจฉัยโรคพืช</p><span class="tag">Machine Learning</span></div>
+        <div class="proj"><h3>เว็บไซต์ขายสกุชชี่</h3><p>ออกแบบหน้าเว็บร้านขายสกุชชี่ เน้นหน้าตาน่ารักและใช้งานง่าย</p><span class="tag">Web Design</span></div>
+        <div class="proj"><h3>ปฏิทินเกม</h3><p>หน้าปฏิทินอีเวนต์เกม ติดตามข้อมูลจากประกาศอย่างเป็นทางการ</p><span class="tag">Web Page</span></div>
+      </div>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
