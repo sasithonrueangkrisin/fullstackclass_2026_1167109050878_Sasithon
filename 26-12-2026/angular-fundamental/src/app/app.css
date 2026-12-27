@@ -1,0 +1,141 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 3rem 1rem;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: Arial, "Noto Sans Thai", sans-serif;
+}
+
+.calculator {
+  width: min(100%, 42rem);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(15 23 42 / 8%);
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.6rem, 5vw, 2rem);
+}
+
+.description {
+  margin: 0 0 2rem;
+  color: #64748b;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 6rem minmax(0, 1fr);
+  gap: 0.875rem;
+  align-items: end;
+}
+
+label {
+  display: grid;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 3rem;
+  padding: 0.75rem 0.875rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.65rem;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgb(37 99 235 / 15%);
+}
+
+button {
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+button:focus-visible {
+  outline: 3px solid rgb(37 99 235 / 30%);
+  outline-offset: 3px;
+}
+
+.error {
+  margin: 1rem 0 0;
+  color: #b91c1c;
+}
+
+.result-area {
+  margin-top: 1.25rem;
+}
+
+.result {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #1e293b;
+  border-radius: 0.875rem;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.result-expression {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.result-value {
+  margin: 0.35rem 0 0;
+  color: #86efac;
+  font-size: clamp(1.75rem, 7vw, 2.5rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.result-value span {
+  color: #cbd5e1;
+  font-weight: 400;
+}
+
+.result-placeholder {
+  margin: 0;
+  padding: 1.25rem 1.5rem;
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.875rem;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  :host {
+    padding: 1.25rem 0.75rem;
+  }
+
+  .fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}

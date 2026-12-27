@@ -1,0 +1,74 @@
+<main class="calculator">
+  <header>
+    <h1>เครื่องคิดเลข</h1>
+    <p class="description">กรอกตัวเลข เลือกเครื่องหมาย แล้วกดคำนวณ</p>
+  </header>
+
+  <form (ngSubmit)="calculate()">
+    <div class="fields">
+      <label>
+        ตัวแปรที่ 1
+        <input
+          type="number"
+          inputmode="decimal"
+          step="any"
+          required
+          name="firstNumber"
+          [(ngModel)]="firstNumber"
+          placeholder="เช่น 12"
+          aria-label="ตัวแปรที่ 1"
+        />
+      </label>
+
+      <label>
+        Operator
+        <input
+          type="text"
+          name="operator"
+          [(ngModel)]="operator"
+          list="operator-options"
+          maxlength="1"
+          pattern="[+*/-]"
+          required
+          placeholder="+"
+          aria-label="Operator"
+        />
+        <datalist id="operator-options">
+          <option value="+"></option>
+          <option value="-"></option>
+          <option value="*"></option>
+          <option value="/"></option>
+        </datalist>
+      </label>
+
+      <label>
+        ตัวแปรที่ 2
+        <input
+          type="number"
+          inputmode="decimal"
+          step="any"
+          required
+          name="secondNumber"
+          [(ngModel)]="secondNumber"
+          placeholder="เช่น 3"
+          aria-label="ตัวแปรที่ 2"
+        />
+      </label>
+    </div>
+
+    <button type="submit">คำนวณ</button>
+  </form>
+
+  <section class="result-area" aria-live="polite" aria-atomic="true">
+    @if (latestResult; as result) {
+      <div class="result">
+        <p class="result-expression">{{ result.expression }}</p>
+        <p class="result-value"><span>=</span> {{ result.result }}</p>
+      </div>
+    } @else {
+      <p class="result-placeholder">ผลลัพธ์จะแสดงที่นี่หลังจากกดคำนวณ</p>
+    }
+  </section>
+
+  <app-calculation-history [records]="history" />
+</main>
